@@ -2,7 +2,7 @@
 
 A tiny practice project for learning the GitHub pull request workflow.
 
-## Wecome
+## Welcome
 
 This script prints a friendly greeting.
 
